@@ -1,0 +1,12 @@
+[package]
+name = "macicons"
+version = "0.1.0"
+edition = "2024"
+description = "A tiny macOS CLI to show, hide, toggle, and inspect Finder desktop icons."
+license = "MIT"
+repository = "https://github.com/saneeeee/macicons"
+readme = "README.md"
+keywords = ["macos", "finder", "desktop", "cli", "icons"]
+categories = ["command-line-utilities"]
+
+[dependencies]
